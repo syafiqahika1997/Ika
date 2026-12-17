@@ -1,0 +1,18 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "npm install --loglevel=error --no-audit --no-fund"
+          },
+          {
+            "type": "command",
+            "command": "node scripts/vo/setup.mjs --soft"
+          }
+        ]
+      }
+    ]
+  }
+}

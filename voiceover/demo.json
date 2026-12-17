@@ -1,0 +1,11 @@
+{
+  "title": "Demo voice-over",
+  "maxWordsPerSubtitle": 4,
+  "leadIn": 0.3,
+  "lines": [
+    { "id": "s1", "text": "Buat video dari phone anda.", "pauseAfter": 0.35 },
+    { "id": "s2", "text": "Tulis skrip, pilih suara lelaki atau perempuan.", "pauseAfter": 0.35 },
+    { "id": "s3", "text": "Suara, sari kata dan animasi bergerak serentak.", "pauseAfter": 0.35 },
+    { "id": "s4", "text": "Percuma, tanpa kunci API.", "pauseAfter": 0.6 }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "_readme": "How brand names are SPOKEN. The text on screen is not changed. Keys are matched as whole words, case-sensitive. Listen with: npm run vo:check -- --script <file> --audio. Respellings below are first guesses: confirm them with the brand owner. \"say\" is for Kecil TTS (yati, michael). Edge voices (yasmin, osman) read the original text unless a term has an \"edge\" respelling.",
+  "terms": {
+    "S Asia": {
+      "say": "Es Ey-sya",
+      "note": "English-style 'es-ei-sya'. Change to 'Es Asia' if the brand is said the Malay way."
+    },
+    "S ASIA": {
+      "say": "Es Ey-sya"
+    },
+    "Choco Albab": {
+      "say": "Coko Albab"
+    },
+    "CHOCO ALBAB": {
+      "say": "Coko Albab"
+    },
+    "ZEKY": {
+      "say": "Ze-ki"
+    },
+    "Zeky": {
+      "say": "Ze-ki"
+    },
+    "NAFESA": {
+      "say": "Nafe-sa",
+      "note": "confirm vowel: Nafe-sa (e as in 'meja') or Nafesa (schwa)"
+    },
+    "Remotion": {
+      "say": "Rimosyen"
+    },
+    "TikTok": {
+      "say": "Tik Tok"
+    },
+    "Claude": {
+      "say": "Klod"
+    },
+    "API": {
+      "say": "E-Pi-Ai"
+    }
+  }
+}

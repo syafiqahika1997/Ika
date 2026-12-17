@@ -1,0 +1,54 @@
+{
+  "_readme": "Vendored Kecil TTS voices. Filled and pinned by: node scripts/vo/setup.mjs --pin (needs huggingface.co once). Each voice is about 8.5 MB.",
+  "attribution": "Voice: Kecil TTS by Suarify (https://github.com/suarify/kecil-tts-js), model licensed CC BY 4.0. Synthetic voice.",
+  "voices": {
+    "yati": {
+      "gender": "female",
+      "repo": "Suarify/kecil-tts-yati-v0.5.0",
+      "folder": "kecil-tts-yati-v0.5.0",
+      "license": "CC BY 4.0",
+      "dtype": "q8",
+      "revision": "7830b03a91dc82509985c48fbeb0524c11e4de21",
+      "files": {
+        "LICENSE": "9cdc0019bc0759f4322e747b53cf6b307cd9eecff8e96a8e4707e7b7ccae79b7",
+        "README.md": "7953cec63fdbd1466bbd75948a466cb60b1bdb6b8fb580891afa1a729e1ff09e",
+        "config.json": "f0407079acc2da50630a1f0dc2dd496b8bfc316b6aa0ebf8696f86ca5ff425ca",
+        "js/g2p/lexicon_e.json": "867e553d2bc882d6fd45cbbfba37cec19363c8add63ea261a2621c1f3756b5cd",
+        "js/g2p/lexicon_en.json": "14d1a609ced3c851e3e8fad440e0b5f7fac7913cdd7893924b5e01acbea3eb0f",
+        "js/g2p/lexicon_exceptions.json": "16dea9b47344c1b6b9ed14e90e09d8ee97126503950e1c3c4c1a15183ba280d8",
+        "js/g2p/package.json": "5a065fe7d8eab2a582f428e11c2ea63aaf70607a54f69cfd5c711b5c53d91b32",
+        "js/g2p/vocab.json": "22b0a08e2a8470153e091f2a9564fb4b86382d3925d40057ba591a3ad9afcede",
+        "onnx/model_quantized.onnx": "7725a91cc5ee2c47dfa874ac8a06ad8e9c889f902579b3620a5e4f41310d2482",
+        "suaradee/lexicon_e.json": "867e553d2bc882d6fd45cbbfba37cec19363c8add63ea261a2621c1f3756b5cd",
+        "suaradee/lexicon_en.json": "593d1bcc7b02a6a668fee0d784d0707577b9b9964b77ac942724dc2153049782",
+        "suaradee/lexicon_exceptions.json": "16dea9b47344c1b6b9ed14e90e09d8ee97126503950e1c3c4c1a15183ba280d8",
+        "suaradee/vocab.json": "22b0a08e2a8470153e091f2a9564fb4b86382d3925d40057ba591a3ad9afcede",
+        "tokenizer.json": "77a02c8e164413299b4b4c403b14f8e0e1c1b727db4d46a09d6327b861060a34"
+      }
+    },
+    "michael": {
+      "gender": "male",
+      "repo": "Suarify/kecil-tts-michael-v0.3.1",
+      "folder": "kecil-tts-michael-v0.3.1",
+      "license": "CC BY 4.0",
+      "dtype": "q8",
+      "revision": "e0f21b4f7eeef9390785bf179b680767e5e3e850",
+      "files": {
+        "LICENSE": "9cdc0019bc0759f4322e747b53cf6b307cd9eecff8e96a8e4707e7b7ccae79b7",
+        "README.md": "39d1070569c0b683b7cea5fa5de0d7279ca1e33d406101de04f1812f5ff6b24d",
+        "config.json": "1654570624f23901904952ca6baa32a4695e726d1f293ecdd473008bf5ed4631",
+        "js/g2p/lexicon_e.json": "867e553d2bc882d6fd45cbbfba37cec19363c8add63ea261a2621c1f3756b5cd",
+        "js/g2p/lexicon_en.json": "14d1a609ced3c851e3e8fad440e0b5f7fac7913cdd7893924b5e01acbea3eb0f",
+        "js/g2p/lexicon_exceptions.json": "9aa4e7242f37b15310c31da21b753c18aaa93d026760804fbb84b0b47c4f30e1",
+        "js/g2p/package.json": "5a065fe7d8eab2a582f428e11c2ea63aaf70607a54f69cfd5c711b5c53d91b32",
+        "js/g2p/vocab.json": "22b0a08e2a8470153e091f2a9564fb4b86382d3925d40057ba591a3ad9afcede",
+        "kecil_tts/lexicon_e.json": "867e553d2bc882d6fd45cbbfba37cec19363c8add63ea261a2621c1f3756b5cd",
+        "kecil_tts/lexicon_en.json": "593d1bcc7b02a6a668fee0d784d0707577b9b9964b77ac942724dc2153049782",
+        "kecil_tts/lexicon_exceptions.json": "9aa4e7242f37b15310c31da21b753c18aaa93d026760804fbb84b0b47c4f30e1",
+        "kecil_tts/vocab.json": "22b0a08e2a8470153e091f2a9564fb4b86382d3925d40057ba591a3ad9afcede",
+        "onnx/model_quantized.onnx": "f67cc3a560ab851bf8cfbf3767f06fae1237db205c51f1a0cc6da35ccf986156",
+        "tokenizer.json": "77a02c8e164413299b4b4c403b14f8e0e1c1b727db4d46a09d6327b861060a34"
+      }
+    }
+  }
+}
